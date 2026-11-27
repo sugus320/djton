@@ -1,5 +1,17 @@
 #EXTM3U url="https://raw.githubusercontent.com/sugus320/djton/refs/heads/main/ais_channels_playlist.m3u"
 
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-300x450.png"group-title="ดูหนัง",Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้
+https://main.24playerhd.com/newplaylist/61b518e5d2c7ef06ae1b5267/61b518e5d2c7ef06ae1b5267.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-300x450.png"group-title="ดูหนัง",ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30
+https://main.24playerhd.com/newplaylist/03f69317be78b98afdda560c/03f69317be78b98afdda560c.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2026/10/Beware-Boiuna-2026-%E0%B8%9A%E0%B8%AD-%E0%B8%A2%E0%B8%B9-%E0%B8%99%E0%B8%B2-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%99-300x450.png"group-title="ดูหนัง",เลื้อยเขมือบยูนาน
+https://main.24playerhd.com/newplaylist/72903976d9c5b8d9aa7d1726/72903976d9c5b8d9aa7d1726.m3u8
+
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716132546006600.png" group-title="AIS Play",เอ็นบีที 2 เอชดี
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://aisplay.ais.th/
@@ -84,7 +96,7 @@ https://mp3.ovp.ais.th:7111/live/eds/V0003/DNH/V0003.mpd?playbackUrlPrefix=https
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133045006544.png" group-title="AIS Play",อมรินทร์ ทีวี เอชดี
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://kicksball.com/
-https://dov.streaming-api.xyz/kicksballcom/amarintv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=
+https://dov.streaming-api.xyz/kicksballcom/amarintv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==
 
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133132006704.png" group-title="AIS Play",7 เอชดี
 #EXTVLCOPT:http-user-agent=ExoPlayer
@@ -102,7 +114,7 @@ https://edge-1.m-fixer.net:8092/stream/ais/hbohd/master.m3u8
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134712006706.png" group-title="AIS Play",เอชบีโอ
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://kicksball.com/
-https://dov.streaming-api.xyz/kicksballcom/hbo/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=
+https://dov.streaming-api.xyz/kicksballcom/hbo/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==
 
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134720006707.png" group-title="AIS Play",เอชบีโอ ซิกเนเจอร์
 #EXTVLCOPT:http-user-agent=ExoPlayer
@@ -122,7 +134,7 @@ https://mp3.ovp.ais.th:7111/live/eds/V0115/DNF/V0115.mpd?playbackUrlPrefix=https
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134649006712.png" group-title="AIS Play",ซิเนแม็กซ์
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://kicksball.com/
-https://dov.streaming-api.xyz/kicksballcom/cinemax/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=|referer=https://kicksball.com/
+https://dov.streaming-api.xyz/kicksballcom/cinemax/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==|referer=https://kicksball.com/
 
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716134635006505.png" group-title="AIS Play",เอเชียน ฮิตส์
 #EXTVLCOPT:http-user-agent=ExoPlayer
@@ -222,7 +234,7 @@ https://mp3.ovp.ais.th:7111/live/eds/V0177/DNH/V0177.mpd?playbackUrlPrefix=https
 #EXTINF:-1 tvg-logo="https://kicksball.com/img/proxy?u=https%3A%2F%2Fliveplayback.net%2Fuploads%2F1724166218.png&s=c55d3a79642f" group-title="AIS Play",True Explore Wild
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://kicksball.com/
-https://dov.streaming-api.xyz/kicksballcom/trueexplorewild/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=
+https://dov.streaming-api.xyz/kicksballcom/trueexplorewild/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==
 
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716135206006737.png" group-title="AIS Play",ดิสคัฟเวอรี่
 #EXTVLCOPT:http-user-agent=ExoPlayer
@@ -246,7 +258,7 @@ https://mp3.ovp.ais.th:7111/live/eds/V0153/DNH/V0153.mpd?playbackUrlPrefix=https
 #EXTINF:-1 tvg-logo="https://kicksball.com/img/proxy?u=https%3A%2F%2Fliveplayback.net%2Fuploads%2F1724167268.png&s=0ca2ff0e51f6" group-title="AIS Play",True Explore Sci
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #EXTVLCOPT:http-referrer=https://kicksball.com/
-https://dov.streaming-api.xyz/kicksballcom/trueexploresci/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=
+https://dov.streaming-api.xyz/kicksballcom/trueexploresci/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==
 
 #EXTINF:-1 tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716135217006617.png" group-title="AIS Play",มายไซน์
 #EXTVLCOPT:http-user-agent=ExoPlayer
@@ -257,16 +269,16 @@ https://edge-1.m-fixer.net:8092/stream/ais/mysci/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-referrer=https://kicksball.com/
 #EXTVLCOPT:http-user-agent=ATMFlix/1.0 (Flutter)
-https://dov.streaming-api.xyz/kicksballcom/truefilm1/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=|referer=https://kicksball.com/
+https://dov.streaming-api.xyz/kicksballcom/truefilm1/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==|referer=https://kicksball.com/
 
 #EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/40de2167af80.webp"group-title="AIS Play",True film2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-referrer=https://kicksball.com/
 #EXTVLCOPT:http-user-agent=ATMFlix/1.0 (Flutter)
-https://dov.streaming-api.xyz/kicksballcom/truefilm2/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=|referer=https://kicksball.com/
+https://dov.streaming-api.xyz/kicksballcom/truefilm2/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==|referer=https://kicksball.com/
 
 _________KICKSBALL KEY_________
 
-wmsAuthSign=c2VydmVyX3RpbWU9MTEvMTgvMjAyNiAxMDoxMToxMiBBTSZoYXNoX3ZhbHVlPXVsWTZaT28rN1RTRGxPa0ZKeTJlRmc9PSZ2YWxpZG1pbnV0ZXM9MjA=
+wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA5OjUzOjQ5IEFNJmhhc2hfdmFsdWU9ZVdOSUhqRm93YmlkV1NFMlhnajM0UT09JnZhbGlkbWludXRlcz0yMA==
 
 _______________________________
