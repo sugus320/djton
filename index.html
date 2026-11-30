@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="th">
+<!DOCTYPE html>
+<html lang="th">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,6 +22,10 @@
     <meta name="theme-color" content="#0A0D11">
     <meta name="color-scheme" content="dark">
     <link rel="icon" href="https://kicksball.com/assets/img/favicon.svg" type="image/svg+xml">
+
+    <!-- ✅ เพิ่มบรรทัดนี้ เพื่อเชื่อมกับ manifest.json -->
+    <link rel="manifest" href="manifest.json">
+
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
@@ -113,6 +118,8 @@
                      <a class="tv-card" href="intent://share.google/v5lc778aOGNjGgidJ#Intent;scheme=https;type=video/*;package=com.mycompany.app.soulbrowser;end" data-disable-mlink="true" target="_self"> <span class="tv-logo-wrap"> <img src="https://cdn.zabbet.com/GC6I/lobby_settings/1e12356c-dbdf-425a-9e29-bab01d31aac0.png" width="80" height="80"> </span> <span class="tv-name">NEW YKZ</span> </a> 
         
                 <a class="tv-card" href="intent://www.hongtae-24hr.com/dashboard#Intent;scheme=https;type=video/*;package=com.mycompany.app.soulbrowser;end" data-disable-mlink="true" target="_self"> <span class="tv-logo-wrap"> <img src="https://www.hongtae-24hr.com/assets/images/main_logo_20260524222215.png?t=v=0.7.0" alt="EM99" loading="lazy" width="80" height="80"> </span> <span class="tv-name">HONGTAE</span> </a> 
+      
+              <a class="tv-card" href="intent://pigslot.art/lobby#Intent;scheme=https;type=video/*;package=com.mycompany.app.soulbrowser;end" data-disable-mlink="true" target="_self"> <span class="tv-logo-wrap"> <img src="https://assets-piguniverse.jklmn23456.com/pigslot-assets/logo/logo.webp" alt="EM99" loading="lazy" width="80" height="80"> </span> <span class="tv-name">PIGSPIN</span> </a> 
       
         <a class="tv-card" href="intent://www.thbio.co/gamelobby/egame?uagt=telegram&path=root#Intent;scheme=https;type=video/*;package=com.mycompany.app.soulbrowser;end" data-disable-mlink="true" target="_self"> <span class="tv-logo-wrap"> <img src="https://raw.githubusercontent.com/sugus320/djton/refs/heads/main/logo.png" alt="EM99" loading="lazy" width="80" height="80"> </span> <span class="tv-name">EM99</span> </a> 
       
@@ -263,6 +270,25 @@ if(toggleBtn && mainMenu) {
     iconOpen.style.display = isOpen ? 'none' : 'block';
     iconClose.style.display = isOpen ? 'block' : 'none';
   });
+}
+</script>
+
+<script>
+let deferredPrompt;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  // ตัวแปรนี้คือสัญญาณว่าเบราว์เซอร์พร้อมแสดงปุ่มติดตั้งแล้ว
+});
+
+// ถ้าอยากให้มีปุ่มกดเองบนหน้าเว็บ สามารถเขียนปุ่ม HTML แล้วเรียกฟังก์ชันนี้ได้
+async function installApp() {
+  if (!deferredPrompt) return;
+  deferredPrompt.prompt();
+  const { outcome } = await deferredPrompt.userChoice;
+  console.log('ผลการติดตั้ง:', outcome);
+  deferredPrompt = null;
 }
 </script>
 
