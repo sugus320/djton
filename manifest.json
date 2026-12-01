@@ -8,7 +8,7 @@
   "theme_color": "#0A0D11",
   "icons": [
     {
-      "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZqvSH_Uv5tLoRjRFSh-7aTtdeCuEdkA5TNdMMyGwasASubPgpEWD80yQ&s",
+      "src": "https://raw.githubusercontent.com/sugus320/djton/refs/heads/main/live-tv.png",
       "sizes": "any",
       "type": "image/svg+xml"
     }
