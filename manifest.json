@@ -1,7 +1,7 @@
 {
-  "name": "KicksBall ทีวีออนไลน์",
-  "short_name": "KicksBall TV",
-  "description": "ดูทีวีออนไลน์ฟรี ช่องกีฬา ข่าว บันเทิง และบอลสด ครบทุกช่อง",
+  "name": "📺ต้นทีวีออนไลน์",
+  "short_name": "ต้นทีวี",
+  "description": "ดูทีวีออนไลน์",
   "start_url": "https://sugus320.github.io/djton/",
   "display": "standalone",
   "background_color": "#0A0D11",
