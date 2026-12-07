@@ -1,4 +1,6 @@
-#EXTM3U 
+#EXTM3U url="https://raw.githubusercontent.com/sugus320/djton/refs/heads/main/3BB_GIGATV.m3u"
+
+url-tvg="https://raw.githubusercontent.com/akkradet/IPTV-THAI/master/guide.xml,https://www.bevy.be/bevyfiles/thailand.xml,https://www.bevy.be/bevyfiles/thailandpremium.xml,https://playidturl1.github.io/epgtv/thailand.xml,https://raw.githubusercontent.com/tdbvip/dontknow/refs/heads/main/combined_epg.xml" refresh="3600" 
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/2.png" group-title="GIGATV",NBT HD
