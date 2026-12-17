@@ -2,7 +2,7 @@
 
 url-tvg="https://playidturl1.github.io/epgtv/thailand.xml,https://raw.githubusercontent.com/tdbvip/dontknow/refs/heads/main/combined_epg.xml" refresh="3600" 
 
-#EXTINF:-1 tvg-logo="https://kserietv.com/wp-content/uploads/2026/08/La-Palma-2024.webp" ,ดูซีรี่ย์ ลาปัลมา LaPalma (2024) พากย์ไทย EP1
+#EXTINF:-1 tvg-logo="https://kserietv.com/wp-content/uploads/2026/08/La-Palma-2024.webp" group-title="ดูหนัง",ดูซีรี่ย์ ลาปัลมา LaPalma (2024) พากย์ไทย EP1
 https://vdohls.com/efm840jpc5/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://kserietv.com/wp-content/uploads/2026/08/La-Palma-2024.webp" group-title="ดูหนัง",ดูซีรี่ย์ ลาปัลมา LaPalma (2024) พากย์ไทย EP2
@@ -13,6 +13,9 @@ https://vdohls.com/l9bk7uolu4/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://kserietv.com/wp-content/uploads/2026/08/La-Palma-2024.webp" group-title="ดูหนัง",ดูซีรี่ย์ ลาปัลมา LaPalma (2024) พากย์ไทย EP4
 https://vdohls.com/lr6ulokg4p/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/Detective-Conan-The-Crimson-Closing-Day-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%9A%E0%B8%97%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B5%E0%B8%8A%E0%B8%B2%E0%B8%94-300x450.png" group-title="ดูหนัง",Detective Conan The Crimson Closing Day (2026) ยอดนักสืบจิ๋วโคนัน บทส่งท้ายสีชาด
+https://main.24playerhd.com/m3u8/2a6e4726af7fd08c624f94e4/2a6e4726af7fd08c624f94e4168.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/2.png" group-title="GIGATV",NBT HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
